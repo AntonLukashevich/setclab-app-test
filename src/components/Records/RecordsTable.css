@@ -1,0 +1,44 @@
+.recordsCard {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 12px;
+}
+
+.recordsAddButton {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.recordsSearch {
+  margin-bottom: 12px;
+}
+
+.recordsTable {
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .recordsCard {
+    padding: 16px;
+  }
+
+  .recordsAddButton {
+    width: auto;
+    margin-bottom: 16px;
+  }
+
+  .recordsSearch {
+    margin-bottom: 16px;
+  }
+}
+
+.records-modal .ant-modal-content {
+  border-radius: 12px;
+}
+
+.records-modal .ant-form-item-label {
+  padding-bottom: 6px;
+}
+
